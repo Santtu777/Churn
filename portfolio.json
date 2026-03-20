@@ -1,0 +1,6 @@
+{
+  "title": "Telco Customer Churn Prediction",
+  "summary": "Explores the IBM Telco Customer Churn dataset (7,043 customers, 21 features) to predict which customers are likely to cancel their service. Compares six classifiers — XGBoost, CatBoost, Logistic Regression, KNN, SVM, Decision Tree, and Random Forest — then tunes the best performer with GridSearchCV. The final Random Forest model achieves 85.6% test accuracy, up from a 72.4% majority-class baseline. Contract type is the strongest predictor of churn (42% feature importance).",
+  "tags": ["machine-learning", "classification", "random-forest", "xgboost", "catboost", "data-analysis", "python", "scikit-learn"],
+  "demo": null
+}
